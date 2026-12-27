@@ -1,20 +1,24 @@
 [package]
-name = "pyrenamer"
+name = "sigmaos_pyrenamer"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: pyRenamer"
-repository = "https://github.com/AaryanSinghChauhan09/pyRenamer"
+description = "SigmaOS component: SigmaOS-pyRenamer"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "pyrenamer_lib"
+name = "sigmaos_pyrenamer_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
+
+[[bin]]
+name = "sigmaos-pyrenamer"
+path = "src/main.rs"
 
 [dependencies]
 thiserror = "1.0"

@@ -1,17 +1,17 @@
 [component]
-name = "pyRenamer"
+name = "SigmaOS-pyRenamer"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Bulk file renamer"
+description = "pyRenamer-style bulk file rename tool for SigmaOS"
 upstream = []
 
 [contract]
-provides = ["bulk-renamer"]
+provides = ["bulk-renamer", "rename-journal", "sigmaos-pyrenamer"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "11 integration tests green on real temp dirs; clippy --all-targets --all-features -D warnings clean; fmt clean; CLI e2e verified (plan/apply/undo roundtrip)"
+next_milestone = "Pattern capture groups, preview diff UI, case-insensitive matching"

@@ -1,6 +1,7 @@
 ## SigmaOS-pyRenamer
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-pyRenamer — Development Plan
 - [pyRenamer_Wiki](pyRenamer_Wiki.md) — SigmaOS-pyRenamer Component Wiki
 
 ## Fleet

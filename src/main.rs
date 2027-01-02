@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-pyRenamer — CLI entry point.
 //!
 //! Commands:
